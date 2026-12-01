@@ -8,7 +8,7 @@ Companies are sorted by name. Contributors are welcomed, open a pull request to 
 
 A company is active if at least one of its listed repositories had a commit on its default branch in the 12 months before November 2026.
 
-**86 companies** (63 independent, 23 acquired, 2 of them since shut down), with **149 repositories**, 124 of them active.
+**86 companies** (62 independent, 24 acquired, 2 of them since shut down), with **149 repositories**, 124 of them active.
 
 | Company | Projects | Founders |
 |---|---|---|
@@ -67,7 +67,7 @@ A company is active if at least one of its listed repositories had a commit on i
 | [Odigos](https://odigos.io/) | ![Stars](https://img.shields.io/github/stars/odigos-io/odigos) [Odigos](https://github.com/odigos-io/odigos) | [Ari Recht](https://www.linkedin.com/in/arirecht/), [Eden Federman](https://www.linkedin.com/in/edenfed/) |
 | [OpenOps](https://www.openops.com/) | ![Stars](https://img.shields.io/github/stars/openops-cloud/openops) [OpenOps](https://github.com/openops-cloud/openops) | [Amit Saar](https://www.linkedin.com/in/amitsaar/), [Rita Gorokhod](https://www.linkedin.com/in/ritagorokhod/) |
 | [Opster](https://opster.com) <br> Acquired by Elastic | ![Stars](https://img.shields.io/github/stars/opensearch-project/opensearch-k8s-operator) [opensearch-k8s-operator](https://github.com/opensearch-project/opensearch-k8s-operator) | [Ori Shafir](https://www.linkedin.com/in/orishafir/), [Shahar Shaked](https://www.linkedin.com/in/shaked-shahar/), [Yonatan Stern](https://www.linkedin.com/in/yonatan-stern-3b37392b/), [Ziv Segal](https://www.linkedin.com/in/ziv-segal) |
-| [Optery](https://www.optery.com/) | ![Stars](https://img.shields.io/github/stars/optery/optery-gpc-chrome-extension) [optery-gpc-chrome-extension](https://github.com/optery/optery-gpc-chrome-extension) | [Chen Atlas](https://www.linkedin.com/in/atlaschen/), [Dekel Barzilay](https://www.linkedin.com/in/dekelev/), [Lawrence Gentilello](https://www.linkedin.com/in/gentilello/) |
+| [Optery](https://www.optery.com/) <br> Acquired by Surfshark | ![Stars](https://img.shields.io/github/stars/optery/optery-gpc-chrome-extension) [optery-gpc-chrome-extension](https://github.com/optery/optery-gpc-chrome-extension) | [Chen Atlas](https://www.linkedin.com/in/atlaschen/), [Dekel Barzilay](https://www.linkedin.com/in/dekelev/), [Lawrence Gentilello](https://www.linkedin.com/in/gentilello/) |
 | [Optibus](https://www.optibus.com/) | ![Stars](https://img.shields.io/github/stars/Optibus/playback) [Playback](https://github.com/Optibus/playback) | [Amos Haggiag](https://www.linkedin.com/in/amoshag/), [Eitan Yanovsky](https://www.linkedin.com/in/eitan-yanovsky-25565214/)|
 | [Orca Security](https://orca.security/) | ![Stars](https://img.shields.io/github/stars/orcasecurity-research/AIGoat) [AIGoat](https://github.com/orcasecurity-research/AIGoat) <br> ![Stars](https://img.shields.io/github/stars/orcasecurity-research/kte) [kte](https://github.com/orcasecurity-research/kte) <br> ![Stars](https://img.shields.io/github/stars/orcasecurity/orca-toolbox) [orca-toolbox](https://github.com/orcasecurity/orca-toolbox) | [Avi Shua](https://www.linkedin.com/in/avishua/), [Gil Geron](https://www.linkedin.com/in/gilgeron/) |
 | [Outburn](https://outburn.health/) | ![Stars](https://img.shields.io/github/stars/Outburn-IL/fume-community) [fume-community](https://github.com/Outburn-IL/fume-community) | [Daniel Mechanik](https://www.linkedin.com/in/danielmechanik/), [Meirav Malkin](https://www.linkedin.com/in/meiravmalkin/) |
