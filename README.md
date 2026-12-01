@@ -8,7 +8,7 @@ Companies are sorted by name. Contributors are welcomed, open a pull request to 
 
 A company is active if at least one of its listed repositories had a commit on its default branch in the 12 months before November 2026.
 
-**86 companies** (64 independent, 22 acquired, 2 of them since shut down), with **149 repositories**, 124 of them active.
+**86 companies** (63 independent, 23 acquired, 2 of them since shut down), with **149 repositories**, 124 of them active.
 
 | Company | Projects | Founders |
 |---|---|---|
@@ -28,7 +28,7 @@ A company is active if at least one of its listed repositories had a commit on i
 | [Capsule Security](https://capsulesecurity.com/) | ![Stars](https://img.shields.io/github/stars/capsulesecurity/clawguard) [clawguard](https://github.com/capsulesecurity/clawguard) | [Lidan Hazout](https://www.linkedin.com/in/lidan-hazout/), [Naor Paz](https://il.linkedin.com/in/naorpaz) |
 | [Checkmarx](https://checkmarx.com/) | ![Stars](https://img.shields.io/github/stars/Checkmarx/kics) [Kics](https://github.com/Checkmarx/kics) <br> ![Stars](https://img.shields.io/github/stars/Checkmarx/capital) [capital](https://github.com/Checkmarx/capital) <br> ![Stars](https://img.shields.io/github/stars/Checkmarx/2ms) [2ms](https://github.com/Checkmarx/2ms) | [Maty Siman](https://www.linkedin.com/in/matysiman/) |
 | [Cloudify](https://cloudify.co/) <br> Acquired by Dell | ![Stars](https://img.shields.io/github/stars/cloudify-cosmo/wagon) [wagon](https://github.com/cloudify-cosmo/wagon) | [Ariel Dan](https://www.linkedin.com/in/ariel-dan/), [Nati Shalom](https://www.linkedin.com/in/natishalom/) |
-| [CloudQuery](https://www.cloudquery.io/) | ![Stars](https://img.shields.io/github/stars/cloudquery/cloudquery) [Cloudquery](https://github.com/cloudquery/cloudquery) | [Yevgeny Pats](https://www.linkedin.com/in/yevgeny-pats-5973328b/) |
+| [CloudQuery](https://www.cloudquery.io/) <br> Merged into env zero | ![Stars](https://img.shields.io/github/stars/cloudquery/cloudquery) [Cloudquery](https://github.com/cloudquery/cloudquery) | [Yevgeny Pats](https://www.linkedin.com/in/yevgeny-pats-5973328b/) |
 | [Comet](https://www.comet.com/) | ![Stars](https://img.shields.io/github/stars/comet-ml/opik) [Opik](https://github.com/comet-ml/opik) | [Gideon Mendels](https://www.linkedin.com/in/gideon-mendels/) |
 | [Configu](https://www.configu.com/) | ![Stars](https://img.shields.io/github/stars/configu/configu) [configu](https://github.com/configu/configu) | [Peleg Porat](https://www.linkedin.com/in/peleg-porat/), [Ran Cohen](https://www.linkedin.com/in/rannn505/) |
 | [Coralogix](https://coralogix.com/) | ![Stars](https://img.shields.io/github/stars/coralogix/zio-k8s)  [zio-k8s](https://github.com/coralogix/zio-k8s) | [Ariel Assaraf](https://www.linkedin.com/in/ariel-assaraf-ab621896/), [Lior Redlus](https://il.linkedin.com/in/redlus), [Yoni Farin​](https://www.linkedin.com/in/yoni-farin-97806874/) |
