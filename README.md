@@ -8,7 +8,7 @@ Companies are sorted by name. Contributors are welcomed, open a pull request to 
 
 A company is active if at least one of its listed repositories had a commit on its default branch in the 12 months before December 2026.
 
-**87 companies** (62 independent, 25 acquired, 2 of them since shut down), with **155 repositories**, 126 of them active.
+**88 companies** (63 independent, 25 acquired, 2 of them since shut down), with **156 repositories**, 127 of them active.
 
 | Company | Projects | Founders |
 |---|---|---|
@@ -63,6 +63,7 @@ A company is active if at least one of its listed repositories had a commit on i
 | [Memphis.dev](https://memphis.dev/) | ![Stars](https://img.shields.io/github/stars/superstreamlabs/memphis) [memphis](https://github.com/superstreamlabs/memphis) | [Avraham Neeman](https://www.linkedin.com/in/avraham-neeman-616092156), [Idan Asulin](https://www.linkedin.com/in/idan-asulin), [Sveta Gimpelson](https://www.linkedin.com/in/sveta-gimpelson/), [Yaniv Ben Hemo](https://www.linkedin.com/in/ybenhemo) |
 | [MetalBear](https://metalbear.com/) | ![Stars](https://img.shields.io/github/stars/metalbear-co/mirrord) [mirrord](https://github.com/metalbear-co/mirrord) | [Aviram Hassan](https://www.linkedin.com/in/aviram-hassan/), [Eyal Bukchin](https://www.linkedin.com/in/eyal-bukchin/) |
 | [Monada](https://monada.co/) <br> Shut down in 2025 | ![Stars](https://img.shields.io/github/stars/winglang/wing) [Wing](https://github.com/winglang/wing) | [Elad Ben-Israel](https://www.linkedin.com/in/hackingonstuff/), [Shai Ber](https://www.linkedin.com/in/shai-ber-245b1226/) |
+| [NanoCo](https://nanoclaw.dev/) | ![Stars](https://img.shields.io/github/stars/nanocoai/nanoclaw) [NanoClaw](https://github.com/nanocoai/nanoclaw) | [Gavriel Cohen](https://www.linkedin.com/in/gavrielco/), [Lazer Cohen](https://www.linkedin.com/in/lazercohen/) |
 | [Neuledge](https://neuledge.com/) | ![Stars](https://img.shields.io/github/stars/neuledge/engine-js) [engine-js](https://github.com/neuledge/engine-js) <br> ![Stars](https://img.shields.io/github/stars/neuledge/computed-types) [computed-types](https://github.com/neuledge/computed-types) <br> ![Stars](https://img.shields.io/github/stars/neuledge/context) [context](https://github.com/neuledge/context) | [Moshe Simantov](https://www.linkedin.com/in/moshesimantov/) |
 | [Novu](https://novu.co/) | ![Stars](https://img.shields.io/github/stars/novuhq/novu) [Novu](https://github.com/novuhq/novu) | [Dima Grossman](https://www.linkedin.com/in/dimagrossman), [Tomer Barnea](https://www.linkedin.com/in/tomerbarnea/) |
 | [Odigos](https://odigos.io/) | ![Stars](https://img.shields.io/github/stars/odigos-io/odigos) [Odigos](https://github.com/odigos-io/odigos) | [Ari Recht](https://www.linkedin.com/in/arirecht/), [Eden Federman](https://www.linkedin.com/in/edenfed/) |
